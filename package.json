@@ -25,7 +25,7 @@
     "license": "GPL-3.0",
     "repository": {
         "type": "git",
-        "url": "https://git.tornado.ws/tornado-packages/snarkjs"
+        "url": "https://codeberg.org/torndao/snarkjs"
     },
     "dependencies": {
         "big-integer": "^1.6.43",
